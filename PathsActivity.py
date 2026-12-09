@@ -339,7 +339,7 @@ state=%d' % (id, initiator, type, service, params, state))
     def event_received_cb(self, collab, buddy, msg):
         ''' Data from a tube has arrived. '''
         command = msg.get("command")
-        if action is None:
+        if command is None:
             return
 
         payload = msg.get("payload")
